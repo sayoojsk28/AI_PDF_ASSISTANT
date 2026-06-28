@@ -60,7 +60,7 @@ AI-PDF-Knowledge-Assistant/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sayoojsk28/AI_PDF_ASSISTANT.git
 ```
 
 Install dependencies:
